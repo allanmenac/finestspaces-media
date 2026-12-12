@@ -1,13 +1,34 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>VISIONARQ · Arquitectura y construcción en San José, Costa Rica</title>
   <meta name="description" content="VISIONARQ — constructora y estudio de arquitectura y diseño en Costa Rica. Construcción llave en mano, diseño arquitectónico e interiores en San José." />
-  <meta property="og:title" content="VISIONARQ · Constructora y Consultora" />
-  <meta property="og:description" content="Arquitectura, construcción, diseño interior y consultoría en San José, Costa Rica." />
+  <link rel="canonical" href="https://visionarqcr.com/" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="VISIONARQ" />
+  <meta name="geo.region" content="CR-SJ" />
+  <meta name="geo.placename" content="San José, Costa Rica" />
+  <meta name="geo.position" content="9.9281;-84.0907" />
+  <meta name="ICBM" content="9.9281, -84.0907" />
+  <meta name="theme-color" content="#141414" />
+  <meta property="og:site_name" content="VISIONARQ" />
+  <meta property="og:locale" content="es_CR" />
   <meta property="og:type" content="website" />
+  <meta property="og:title" content="VISIONARQ · Constructora y Consultora en Costa Rica" />
+  <meta property="og:description" content="VISIONARQ — constructora y estudio de arquitectura y diseño en Costa Rica. Construcción llave en mano, diseño arquitectónico e interiores en San José." />
+  <meta property="og:url" content="https://visionarqcr.com/" />
+  <meta property="og:image" content="https://visionarqcr.com/assets/img/og-default.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="VISIONARQ — Constructora y Consultora en Costa Rica" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VISIONARQ · Constructora y Consultora en Costa Rica" />
+  <meta name="twitter:description" content="VISIONARQ — constructora y estudio de arquitectura y diseño en Costa Rica. Construcción llave en mano, diseño arquitectónico e interiores en San José." />
+  <meta name="twitter:image" content="https://visionarqcr.com/assets/img/og-default.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="apple-touch-icon" href="assets/img/logo-va.png" />
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
@@ -191,18 +212,55 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "GeneralContractor",
-    "name": "VISIONARQ",
-    "description": "Estudio de arquitectura y construcción en San José, Costa Rica: diseño arquitectónico, construcción llave en mano, diseño de interiores y consultoría.",
-    "image": "assets/img/logo-va.png",
-    "email": "vision.arqcr@gmail.com",
-    "telephone": "+506 6454 8401",
-    "areaServed": "Costa Rica",
-    "address": { "@type": "PostalAddress", "addressLocality": "San José", "addressCountry": "CR" },
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "48", "bestRating": "5" },
-    "review": [
-      { "@type": "Review", "author": {"@type":"Person","name":"María Fernández"}, "reviewRating": {"@type":"Rating","ratingValue":"5"}, "reviewBody": "Transformaron por completo nuestra casa. Cumplieron tiempos y presupuesto." },
-      { "@type": "Review", "author": {"@type":"Person","name":"Carlos Jiménez"}, "reviewRating": {"@type":"Rating","ratingValue":"5"}, "reviewBody": "Profesionalismo de principio a fin. Un solo equipo responsable de todo." }
+    "@graph": [
+      {
+        "@type": ["GeneralContractor", "Architect", "HomeAndConstructionBusiness"],
+        "@id": "https://visionarqcr.com/#business",
+        "name": "VISIONARQ",
+        "alternateName": "VISIONARQ Constructora y Consultora",
+        "description": "Constructora y estudio de arquitectura, diseño de interiores y consultoría en San José, Costa Rica. Diseño y construcción integrados: construcción llave en mano, arquitectura a la medida e interiorismo.",
+        "url": "https://visionarqcr.com/",
+        "image": "https://visionarqcr.com/assets/img/og-default.png",
+        "logo": "https://visionarqcr.com/assets/img/logo-va.png",
+        "email": "vision.arqcr@gmail.com",
+        "telephone": "+506 6454 8401",
+        "priceRange": "$$-$$$",
+        "knowsLanguage": ["es", "en"],
+        "areaServed": [
+          { "@type": "Country", "name": "Costa Rica" },
+          { "@type": "City", "name": "San José" }
+        ],
+        "address": { "@type": "PostalAddress", "addressLocality": "San José", "addressRegion": "San José", "addressCountry": "CR" },
+        "geo": { "@type": "GeoCoordinates", "latitude": 9.9281, "longitude": -84.0907 },
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:00", "closes": "17:00"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Servicios VISIONARQ",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Construcción llave en mano", "url": "https://visionarqcr.com/servicio.html?s=construccion" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Diseño arquitectónico", "url": "https://visionarqcr.com/servicio.html?s=arquitectura" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Diseño de interiores", "url": "https://visionarqcr.com/servicio.html?s=interiores" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Consultoría y permisos", "url": "https://visionarqcr.com/servicio.html?s=consultoria" } }
+          ]
+        },
+        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "48", "bestRating": "5" },
+        "review": [
+          { "@type": "Review", "author": {"@type":"Person","name":"María Fernández"}, "reviewRating": {"@type":"Rating","ratingValue":"5"}, "reviewBody": "Transformaron por completo nuestra casa. Cumplieron tiempos y presupuesto." },
+          { "@type": "Review", "author": {"@type":"Person","name":"Carlos Jiménez"}, "reviewRating": {"@type":"Rating","ratingValue":"5"}, "reviewBody": "Profesionalismo de principio a fin. Un solo equipo responsable de todo." }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://visionarqcr.com/#website",
+        "url": "https://visionarqcr.com/",
+        "name": "VISIONARQ",
+        "inLanguage": "es-CR",
+        "publisher": { "@id": "https://visionarqcr.com/#business" }
+      }
     ]
   }
   </script>

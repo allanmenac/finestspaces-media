@@ -1,0 +1,15 @@
+{
+  "name": "VISIONARQ — Constructora y Consultora",
+  "short_name": "VISIONARQ",
+  "description": "Constructora y estudio de arquitectura, diseño e interiores en San José, Costa Rica.",
+  "lang": "es-CR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ECECEA",
+  "theme_color": "#141414",
+  "icons": [
+    { "src": "assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/img/logo-va.png", "sizes": "803x311", "type": "image/png" }
+  ]
+}

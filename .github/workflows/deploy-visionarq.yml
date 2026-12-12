@@ -35,6 +35,10 @@ jobs:
           cp index.html servicios.html portafolio.html proyecto.html \
              servicio.html nosotros.html blog.html contacto.html gracias.html \
              netlify.toml README.md ../target/
+          # archivos SEO / crawlers (copiar solo si existen)
+          for f in robots.txt sitemap.xml llms.txt site.webmanifest _headers; do
+            [ -f "$f" ] && cp "$f" ../target/
+          done
           cp -r assets ../target/
 
       - name: Confirmar y subir a visionarq
